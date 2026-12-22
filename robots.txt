@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maher-4.github.io/sitemap.xml
