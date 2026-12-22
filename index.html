@@ -3315,12 +3315,12 @@
       education: [
         {
           id: "edu-menoufia",
-          title: "Bachelor's Degree",
+          title: "Bachelor's Degree in English Language and Literature",
           org: "Menoufia University — Menoufia, Egypt",
           period: "Expected 2027",
           hint: "Click to view University Logo",
           modalType: "menoufia",
-          details: "Undergraduate Bachelor's Degree at Menoufia University, Menoufia, Egypt. Expected graduation in 2027, actively participating in group analytics projects and academic teams."
+          details: "Undergraduate Bachelor's Degree in English Language and Literature at Menoufia University, Menoufia, Egypt. Expected graduation in 2027, actively participating in group analytics projects and academic teams."
         },
         {
           id: "edu-depi",
@@ -3339,6 +3339,15 @@
           hint: "Click to view Program Logo & Details",
           modalType: "gci-logo",
           details: "Contributed end-to-end data collection, preprocessing, exploratory analysis, and visualization workflows across international analytical challenges."
+        },
+        {
+          id: "exp-mawadda",
+          title: "Volunteer Participant — Mawadda Initiative",
+          org: "Ministry of Social Solidarity — Egypt",
+          period: "Nov 2025 – Present",
+          hint: "Click to view details",
+          modalType: "mawadda",
+          details: "Volunteer participant in the Mawadda Initiative, a national programme under Egypt's Ministry of Social Solidarity that strengthens family relationships, promotes healthy marriages, and supports community well-being."
         }
       ],
       certifications: [
@@ -3661,11 +3670,11 @@
       },
       education: {
         "edu-menoufia": {
-          title: "درجة البكالوريوس",
+          title: "درجة البكالوريوس في اللغة الإنجليزية وآدابها",
           org: "جامعة المنوفية — المنوفية، مصر",
           period: "متوقع 2027",
           hint: "اضغط لعرض شعار الجامعة",
-          details: "درجة بكالوريوس في جامعة المنوفية، المنوفية، مصر. التخرج المتوقع 2027، مع مشاركة فعلية في مشاريع تحليلية جماعية وفرق أكاديمية."
+          details: "درجة بكالوريوس في اللغة الإنجليزية وآدابها بجامعة المنوفية، المنوفية، مصر. التخرج المتوقع 2027، مع مشاركة فعلية في مشاريع تحليلية جماعية وفرق أكاديمية."
         },
         "edu-depi": {
           title: "تدريب محلل بيانات (DEPI)",
@@ -3680,6 +3689,13 @@
           period: "أبريل 2026 – يونيو 2026",
           hint: "اضغط لعرض شعار البرنامج والتفاصيل",
           details: "ساهمت في سير عمل متكامل لجمع البيانات والمعالجة المسبقة والتحليل الاستكشافي والتصور البصري عبر تحديات تحليلية دولية."
+        },
+        "exp-mawadda": {
+          title: "مشارك متطوع — مبادرة مودة",
+          org: "وزارة التضامن الاجتماعي — مصر",
+          period: "نوفمبر 2025 – حتى الآن",
+          hint: "اضغط لعرض التفاصيل",
+          details: "مشارك متطوع في مبادرة مودة، برنامج قومي تحت إشراف وزارة التضامن الاجتماعي يهدف إلى تعزيز العلاقات الأسرية والترويج للزواج الصحي ودعم رفاهية المجتمع."
         }
       },
       certifications: {
@@ -3929,6 +3945,9 @@
       if (modalType === "cert-berlitz") {
         return `<img src="${CRED_ASSETS.certBerlitz}" alt="Berlitz Business English Certificate Preview" loading="lazy" />`;
       }
+      if (modalType === "mawadda") {
+        return `<svg viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5.2 5.2 0 0 0-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 1 0-7.4 7.4L12 21.6l8.8-8.6a5.2 5.2 0 0 0 0-7.4Z"/></svg>`;
+      }
       return "";
     }
 
@@ -3959,6 +3978,15 @@
         return `<div class="cred-logo-showcase">
           <img class="cred-logo-img" src="${src}" alt="Digital Egypt Pioneers Initiative Logo" />
           <div class="cred-logo-caption">${cap}</div>
+        </div>`;
+      }
+      if (type === "mawadda") {
+        const mawaddaCap = lang === "ar"
+          ? "مبادرة مودة — وزارة التضامن الاجتماعي، مصر"
+          : "Mawadda Initiative — Ministry of Social Solidarity, Egypt";
+        return `<div class="cred-logo-showcase">
+          <svg viewBox="0 0 24 24" width="92" height="92" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="color:var(--cyan);display:block;margin:0 auto;" aria-hidden="true"><path d="M20.8 5.6a5.2 5.2 0 0 0-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 1 0-7.4 7.4L12 21.6l8.8-8.6a5.2 5.2 0 0 0 0-7.4Z"/></svg>
+          <div class="cred-logo-caption">${formatRichText(mawaddaCap)}</div>
         </div>`;
       }
       const gciCap = lang === "ar"
