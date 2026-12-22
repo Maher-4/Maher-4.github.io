@@ -626,14 +626,6 @@
       to { visibility: hidden; }
     }
 
-    .hero-tagline {
-      font-size: 0.92rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      color: var(--text-secondary);
-      margin: -6px 0 18px;
-    }
-
     .hero-desc {
       max-width: 610px;
       font-size: 1.03rem;
@@ -2732,10 +2724,6 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
       <span class="nav-tooltip" data-i18n="navPortfolio">Portfolio</span>
     </a>
-    <a href="#experience" class="nav-btn" data-section="experience" aria-label="Experience" data-i18n-aria="navExperienceAria">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
-      <span class="nav-tooltip" data-i18n="navExperience">Experience</span>
-    </a>
     <a href="#education" class="nav-btn" data-section="education" aria-label="Education" data-i18n-aria="navEducationAria">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
       <span class="nav-tooltip" data-i18n="navEducation">Education</span>
@@ -2758,7 +2746,6 @@
         <span data-i18n="heroBadge">Open to Data Analyst &amp; BI Opportunities</span>
       </div>
       <h1 class="hero-title" data-i18n-html="heroTitle">Hi, I'm <span class="accent">Maher</span></h1>
-      <p class="hero-tagline" data-i18n="heroTagline">Data Analyst | SQL | Python | Power BI</p>
       <div class="hero-typing">
         <span data-i18n="heroIm">I'm a</span> <span id="typedRole" class="typed-text">Data Analyst</span><span class="typing-cursor">|</span>
       </div>
@@ -2892,29 +2879,7 @@
 
     <div class="section-divider"></div>
 
-    <!-- 4. Experience Section -->
-    <section id="experience" class="section reveal">
-      <div class="section-header">
-        <div class="section-icon-wrap" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-        </div>
-        <h2 class="section-title" data-i18n-html="experienceTitle"><span class="text-cyan">Experience</span></h2>
-        <p class="section-subtitle" data-i18n="experienceSub">Click the role to view the full description</p>
-      </div>
-      <div class="edu-grid">
-        <div>
-          <div class="edu-col-title">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>
-            <span data-i18n="expCol1">Professional Experience</span>
-          </div>
-          <div id="experienceList" class="edu-stack"></div>
-        </div>
-      </div>
-    </section>
-
-    <div class="section-divider"></div>
-
-    <!-- 5. Education & Certifications Section -->
+    <!-- 4. Education & Certifications Section -->
     <section id="education" class="section reveal">
       <div class="section-header">
         <div class="section-icon-wrap" aria-hidden="true">
@@ -2943,7 +2908,7 @@
 
     <div class="section-divider"></div>
 
-    <!-- 6. Languages Section -->
+    <!-- 5. Languages Section -->
     <section id="languages" class="section reveal">
       <div class="section-header">
         <h2 class="section-title" data-i18n-html="languagesTitle"><span class="text-cyan">Languages</span></h2>
@@ -2957,7 +2922,7 @@
 
     <div class="section-divider"></div>
 
-    <!-- 7. Contact Section -->
+    <!-- 6. Contact Section -->
     <section id="contact" class="section reveal">
       <div class="section-header">
         <h2 class="section-title" data-i18n-html="contactTitle">Get in <span class="text-cyan">Touch</span></h2>
@@ -3348,17 +3313,6 @@
           ]
         }
       ],
-      experience: [
-        {
-          id: "exp-depi",
-          title: "Data Analyst",
-          org: "Digital Egypt Pioneers Initiative (DEPI) — MCIT, Egypt",
-          period: "Nov 2025 – Present",
-          hint: "Click to view role details",
-          modalType: "depi-logo",
-          details: "Data Analyst on the Data Analytics track of the Digital Egypt Pioneers Initiative, under Egypt's Ministry of Communications and Information Technology: prompt engineering for AI-assisted data workflows, foundations of data and analytics, data-driven decision making, data preparation and cleaning with Python and SQL, exploratory data analysis, visualisation in Tableau and Power BI, data governance, and a capstone project."
-        }
-      ],
       education: [
         {
           id: "edu-menoufia",
@@ -3435,11 +3389,6 @@
         navHome: "Home", navHomeAria: "Home",
         navSkills: "Skills", navSkillsAria: "My Skills",
         navPortfolio: "Portfolio", navPortfolioAria: "My Portfolio",
-        navExperience: "Experience", navExperienceAria: "Experience",
-        heroTagline: "Data Analyst | SQL | Python | Power BI",
-        experienceTitle: '<span class="text-cyan">Experience</span>',
-        experienceSub: "Click the role to view the full description",
-        expCol1: "Professional Experience",
         navEducation: "Education", navEducationAria: "Education",
         navLanguages: "Languages", navLanguagesAria: "Languages",
         navContact: "Contact", navContactAria: "Contact",
@@ -3531,11 +3480,6 @@
         navHome: "الرئيسية", navHomeAria: "الرئيسية",
         navSkills: "المهارات", navSkillsAria: "مهاراتي",
         navPortfolio: "الأعمال", navPortfolioAria: "أعمالي",
-        navExperience: "الخبرة", navExperienceAria: "الخبرة",
-        heroTagline: "محلل بيانات | SQL | Python | Power BI",
-        experienceTitle: '<span class="text-cyan">الخبرة</span>',
-        experienceSub: "اضغط على الدور لعرض الوصف الكامل",
-        expCol1: "الخبرة المهنية",
         navEducation: "التعليم", navEducationAria: "التعليم",
         navLanguages: "اللغات", navLanguagesAria: "اللغات",
         navContact: "تواصل", navContactAria: "تواصل",
@@ -3716,15 +3660,6 @@
           links: { "Drive Folder": "مجلد Drive" }
         }
       },
-      experience: {
-        "exp-depi": {
-          title: "محلل بيانات",
-          org: "مبادرة رواد مصر الرقمية (DEPI) — وزارة الاتصالات، مصر",
-          period: "نوفمبر 2025 – حتى الآن",
-          hint: "اضغط لعرض تفاصيل الدور",
-          details: "محلل بيانات في مسار تحليل البيانات بمبادرة رواد مصر الرقمية تحت إشراف وزارة الاتصالات وتكنولوجيا المعلومات: هندسة الأوامر لسير عمل البيانات المدعوم بالذكاء الاصطناعي، أساسيات البيانات والتحليلات، اتخاذ القرارات المبنية على البيانات، تجهيز البيانات وتنظيفها باستخدام Python وSQL، التحليل الاستكشافي للبيانات، التصور البصري في Tableau وPower BI، حوكمة البيانات، ومشروع تخرج."
-        }
-      },
       education: {
         "edu-menoufia": {
           title: "درجة البكالوريوس",
@@ -3902,7 +3837,6 @@
       renderSkills();
       renderFilters();
       renderProjects();
-      renderExperience();
       renderEducation();
       renderLanguages();
       renderContactCards();
@@ -4314,8 +4248,8 @@
     }
 
     // Render Clickable Education & Certifications (DEPI + Berlitz ONLY)
-    function openCredentialModal(item, triggerEl, groupOverride) {
-      const group = groupOverride || (item.period ? "education" : "certifications");
+    function openCredentialModal(item, triggerEl) {
+      const group = item.period ? "education" : "certifications";
       const when = item.period || item.year;
       document.getElementById("credModalTitle").textContent = L(group, item.id, "title", item.title);
       document.getElementById("credModalSub").textContent = `${L(group, item.id, "org", item.org)} • ${L(group, item.id, item.period ? "period" : "year", when)}`;
@@ -4334,33 +4268,6 @@
         ${driveBtn}
       `;
       openModalById("credModal", triggerEl);
-    }
-
-    function renderExperience() {
-      const list = document.getElementById("experienceList");
-      if (!list) return;
-      list.innerHTML = PORTFOLIO_DATA.experience.map(ex => `
-        <button type="button" class="edu-card" data-exp-id="${ex.id}">
-          <div class="edu-card-left">
-            <div class="edu-icon" aria-hidden="true">
-              ${getCardThumbMarkup(ex.modalType)}
-            </div>
-            <div>
-              <div class="edu-name">${formatRichText(L("experience", ex.id, "title", ex.title))}</div>
-              <div class="edu-org">${formatRichText(L("experience", ex.id, "org", ex.org))}</div>
-              <div class="edu-cta-hint">${formatRichText(L("experience", ex.id, "hint", ex.hint))} <span aria-hidden="true">${arrowGlyph()}</span></div>
-            </div>
-          </div>
-          <span class="edu-year">${L("experience", ex.id, "period", ex.period)}</span>
-        </button>
-      `).join("");
-
-      list.querySelectorAll(".edu-card").forEach(btn => {
-        btn.addEventListener("click", () => {
-          const found = PORTFOLIO_DATA.experience.find(x => x.id === btn.getAttribute("data-exp-id"));
-          if (found) openCredentialModal(found, btn, "experience");
-        });
-      });
     }
 
     function renderEducation() {
@@ -4908,7 +4815,7 @@
       const scrollBtn = document.getElementById("scrollTopBtn");
       const watermark = document.getElementById("brandWatermark");
       const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const sections = ["home", "skills", "portfolio", "experience", "education", "languages", "contact"]
+      const sections = ["home", "skills", "portfolio", "education", "languages", "contact"]
         .map(id => document.getElementById(id))
         .filter(Boolean);
 
